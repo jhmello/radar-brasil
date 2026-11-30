@@ -1,5 +1,5 @@
 {
- "executado_em": "2026-11-29T17:52:15.087668+00:00",
+ "executado_em": "2026-11-30T22:36:47.766015+00:00",
  "fontes": {
   "sgs:selic_meta": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "sgs:dolar_ptax": {
    "ok": true,
-   "detalhe": "272 pontos"
+   "detalhe": "273 pontos"
   },
   "sgs:ipca_mensal": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "sgs:divida_bruta": {
    "ok": true,
-   "detalhe": "35 pontos"
+   "detalhe": "36 pontos"
   },
   "focus": {
    "ok": true,
