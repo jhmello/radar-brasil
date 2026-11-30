@@ -1,5 +1,50 @@
 [
  {
+  "titulo": "Governo Lula questiona consumo de carne vermelha",
+  "resumo": "O governo federal incluiu mudanças nos hábitos alimentares da população entre as medidas previstas no Plano Clima 2024-2035 . O documento questiona o consumo de carne vermelha no Brasil e defende a ampliação de fontes alternativas de proteína, entre elas vegetais, fungos e…",
+  "link": "https://revistaoeste.com/politica/governo-lula-questiona-consumo-de-carne-vermelha/",
+  "fonte": "Revista Oeste",
+  "perfil": "conservador",
+  "tema": "brasil",
+  "publicado": "2026-11-30T22:51:23+00:00"
+ },
+ {
+  "titulo": "Exilado do 8 de janeiro morre na Argentina",
+  "resumo": "Morreu na última sexta-feira, 27, em La Plata, na Argentina, Jesildo de Oliveira Lacerda, de 59 anos, exilado do 8 de janeiro. A Associação dos Familiares e Vítimas do 8 de Janeiro (Asfav) começou uma campanha para arrecadar fundos e ajudar a custear o traslado e sepultamento.…",
+  "link": "https://revistaoeste.com/politica/exilado-do-8-de-janeiro-morre-na-argentina/",
+  "fonte": "Revista Oeste",
+  "perfil": "conservador",
+  "tema": "brasil",
+  "publicado": "2026-11-30T22:49:00+00:00"
+ },
+ {
+  "titulo": "BRB confirma conversas com Caixa para ‘parceria financeira e alternativas de investimento’",
+  "resumo": "O Banco de Brasília vive uma crise financeira após prejuízos decorrentes da compra de carteiras de crédito fraudulentas do Master",
+  "link": "https://www.cartacapital.com.br/economia/brb-confirma-conversas-com-caixa-para-parceria-financeira-e-alternativas-de-investimento/",
+  "fonte": "CartaCapital",
+  "perfil": "progressista",
+  "tema": "brasil",
+  "publicado": "2026-11-30T22:45:30+00:00"
+ },
+ {
+  "titulo": "Fachin diz que plenário definirá relatoria do caso Master até fim do ano",
+  "resumo": "Presidente do STF afirma que ministros decidirão se André Mendonça retoma a condução do inquérito",
+  "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-plenario-definira-relatoria-do-caso-master-ate-fim-do-ano/",
+  "fonte": "Poder360",
+  "perfil": "independente",
+  "tema": "brasil",
+  "publicado": "2026-11-30T22:42:56+00:00"
+ },
+ {
+  "titulo": "Nvidia anuncia novas medidas de conformidade em meio a pressão do Congresso dos EUA",
+  "resumo": "A Nvidia afirmou nesta segunda-feira (30) que planeja contratar um diretor de conformidade e passar a exigir que compradores de chips no exterior utilizem um software que rastreie a localização de sua tecnologia . Leia mais (11/30/2026 - 19h40)",
+  "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-anuncia-novas-medidas-de-conformidade-em-meio-a-pressao-do-congresso-dos-eua.shtml",
+  "fonte": "Folha Mercado",
+  "perfil": "grande imprensa",
+  "tema": "economia",
+  "publicado": "2026-11-30T22:40:00+00:00"
+ },
+ {
   "titulo": "ADRs brasileiras sobem em Nova York e Ibovespa também avança",
   "resumo": "PagSeguro e XP aumentaram, enquanto Suzano, Tim e Light fecharam em baixa",
   "link": "https://www.poder360.com.br/poder-economia/adrs-brasileiras-sobem-em-nova-york-mesmo-e-ibovespa-tambem-avanca/",
@@ -16,6 +61,15 @@
   "perfil": "conservador",
   "tema": "brasil",
   "publicado": "2026-11-30T22:30:00+00:00"
+ },
+ {
+  "titulo": "Lula confirma Geraldo Alckmin como ministro da Segurança Pública",
+  "resumo": "O convite foi formalizado durante uma reunião no Palácio do Planalto",
+  "link": "https://www.cartacapital.com.br/politica/lula-confirma-geraldo-alckmin-como-ministro-da-seguranca-publica/",
+  "fonte": "CartaCapital",
+  "perfil": "progressista",
+  "tema": "brasil",
+  "publicado": "2026-11-30T22:26:52+00:00"
  },
  {
   "titulo": "Ecommerce brasileiro movimenta R$ 11,7 bi em 4 dias de Black Friday, 4,4% a mais que em 2025",
@@ -45,6 +99,15 @@
   "publicado": "2026-11-30T22:16:19+00:00"
  },
  {
+  "titulo": "Lula entrega títulos de domínio a 17 comunidades quilombolas",
+  "resumo": "O presidente Luiz Inácio Lula da Silva entregou, nesta segunda-feira (30), 26 títulos de domínio a 17 territórios quilombolas. O evento ocorreu no Palácio do Planalto e marcou a celebração ao Mês da Consciência Negra. O presidente também promulgou decretos de interesse social de…",
+  "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-entrega-titulos-de-dominio-17-comunidades-quilombolas",
+  "fonte": "Agência Brasil",
+  "perfil": "estatal",
+  "tema": "brasil",
+  "publicado": "2026-11-30T22:15:00+00:00"
+ },
+ {
   "titulo": "Primeira Turma do STF mantém suspensão de passaporte de Flávio Bolsonaro",
   "resumo": "A Primeira Turma do STF (Supremo Tribunal Federal) decidiu nesta segunda-feira (30) manter a suspensão dos passaportes do senador e candidato à Presidência derrotado Flávio Bolsonaro (PL-RJ). A medida havia sido determinada por Alexandre de Moraes após o segundo turno das…",
   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/primeira-turma-do-stf-mantem-suspensao-de-passaporte-de-flavio-bolsonaro.shtml",
@@ -52,6 +115,15 @@
   "perfil": "grande imprensa",
   "tema": "brasil",
   "publicado": "2026-11-30T22:14:00+00:00"
+ },
+ {
+  "titulo": "Bolsonaro tem ‘evolução clínica satisfatória’, diz novo boletim médico",
+  "resumo": "O ex-presidente, que está internado no hospital DF Star, segue em previsão de alta",
+  "link": "https://www.cartacapital.com.br/politica/bolsonaro-tem-evolucao-clinica-satisfatoria-diz-novo-boletim-medico/",
+  "fonte": "CartaCapital",
+  "perfil": "progressista",
+  "tema": "brasil",
+  "publicado": "2026-11-30T22:13:16+00:00"
  },
  {
   "titulo": "Em 14 anos à frente do governo de SP, Alckmin lidou facções criminosas; homicídios caíram no período",
@@ -79,6 +151,33 @@
   "perfil": "grande imprensa",
   "tema": "brasil",
   "publicado": "2026-11-30T22:09:34+00:00"
+ },
+ {
+  "titulo": "Gonet pede que STF aceite denúncia contra 9 pessoas por suposta venda de decisões no STJ",
+  "resumo": "Procurador-geral que o caso deve seguir no Supremo por ligação com investigações sob sigilo",
+  "link": "https://www.cartacapital.com.br/justica/gonet-pede-que-stf-aceite-denuncia-contra-9-pessoas-por-suposta-venda-de-decisoes-no-stj/",
+  "fonte": "CartaCapital",
+  "perfil": "progressista",
+  "tema": "brasil",
+  "publicado": "2026-11-30T22:08:46+00:00"
+ },
+ {
+  "titulo": "Tem milho-verde em casa? Aprenda a fazer uma fritada saudável e saborosa para o jantar",
+  "resumo": "Nos dias em que o tempo para cozinhar é curto, a fritada de milho-verde rende um jantar leve, econômico e cheio de sabor. Preparada com poucos ingredientes, ela ganha uma crosta dourada e crocante, enquanto o interior permanece macio. A cada garfada, os grãos inteiros […]",
+  "link": "https://www.cartacapital.com.br/receitas/tem-milho-verde-em-casa-aprenda-a-fazer-uma-fritada-saudavel-e-saborosa-para-o-jantar/",
+  "fonte": "CartaCapital",
+  "perfil": "progressista",
+  "tema": "brasil",
+  "publicado": "2026-11-30T22:02:59+00:00"
+ },
+ {
+  "titulo": "Shiva: veja como se conectar com a energia do deus da transformação",
+  "resumo": "Existem momentos na vida em que precisamos deixar para trás antigas versões de nós mesmos para abrir espaço para novas experiências. Embora esse processo nem sempre seja confortável, a espiritualidade nos apresenta diferentes caminhos para compreender e acolher as mudanças. Um…",
+  "link": "https://www.cartacapital.com.br/astrologia/shiva-veja-como-se-conectar-com-a-energia-do-deus-da-transformacao/",
+  "fonte": "CartaCapital",
+  "perfil": "progressista",
+  "tema": "brasil",
+  "publicado": "2026-11-30T22:02:48+00:00"
  },
  {
   "titulo": "É possível recuperar uma internet mais democrática?",
