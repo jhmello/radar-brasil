@@ -1,5 +1,5 @@
 {
- "executado_em": "2026-12-04T17:58:54.273804+00:00",
+ "executado_em": "2026-12-05T17:59:47.451647+00:00",
  "fontes": {
   "sgs:selic_meta": {
    "ok": true,
@@ -7,27 +7,27 @@
   },
   "sgs:dolar_ptax": {
    "ok": true,
-   "detalhe": "274 pontos"
+   "detalhe": "273 pontos"
   },
   "sgs:ipca_mensal": {
    "ok": true,
-   "detalhe": "36 pontos"
+   "detalhe": "35 pontos"
   },
   "sgs:ipca_12m": {
    "ok": true,
-   "detalhe": "36 pontos"
+   "detalhe": "35 pontos"
   },
   "sgs:desemprego": {
    "ok": true,
-   "detalhe": "36 pontos"
+   "detalhe": "35 pontos"
   },
   "sgs:ibc_br": {
    "ok": true,
-   "detalhe": "35 pontos"
+   "detalhe": "34 pontos"
   },
   "sgs:divida_bruta": {
    "ok": true,
-   "detalhe": "36 pontos"
+   "detalhe": "35 pontos"
   },
   "focus": {
    "ok": true,
