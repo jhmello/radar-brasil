@@ -1,33 +1,33 @@
 {
- "executado_em": "2026-12-13T01:11:15.991432+00:00",
+ "executado_em": "2026-12-14T00:55:15.932097+00:00",
  "fontes": {
   "sgs:selic_meta": {
-   "ok": true,
-   "detalhe": "1101 pontos"
+   "ok": false,
+   "detalhe": "Expecting value: line 1 column 1 (char 0)"
   },
   "sgs:dolar_ptax": {
-   "ok": true,
-   "detalhe": "272 pontos"
+   "ok": false,
+   "detalhe": "Expecting value: line 1 column 1 (char 0)"
   },
   "sgs:ipca_mensal": {
-   "ok": true,
-   "detalhe": "36 pontos"
+   "ok": false,
+   "detalhe": "HTTP 502"
   },
   "sgs:ipca_12m": {
-   "ok": true,
-   "detalhe": "36 pontos"
+   "ok": false,
+   "detalhe": "HTTP 503"
   },
   "sgs:desemprego": {
-   "ok": true,
-   "detalhe": "35 pontos"
+   "ok": false,
+   "detalhe": "HTTP 503"
   },
   "sgs:ibc_br": {
-   "ok": true,
-   "detalhe": "35 pontos"
+   "ok": false,
+   "detalhe": "HTTP 503"
   },
   "sgs:divida_bruta": {
-   "ok": true,
-   "detalhe": "35 pontos"
+   "ok": false,
+   "detalhe": "HTTP 503"
   },
   "focus": {
    "ok": true,
