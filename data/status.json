@@ -1,33 +1,33 @@
 {
- "executado_em": "2026-12-14T00:55:15.932097+00:00",
+ "executado_em": "2026-12-15T06:39:41.437061+00:00",
  "fontes": {
   "sgs:selic_meta": {
-   "ok": false,
-   "detalhe": "Expecting value: line 1 column 1 (char 0)"
+   "ok": true,
+   "detalhe": "1101 pontos"
   },
   "sgs:dolar_ptax": {
-   "ok": false,
-   "detalhe": "Expecting value: line 1 column 1 (char 0)"
+   "ok": true,
+   "detalhe": "273 pontos"
   },
   "sgs:ipca_mensal": {
-   "ok": false,
-   "detalhe": "HTTP 502"
+   "ok": true,
+   "detalhe": "36 pontos"
   },
   "sgs:ipca_12m": {
-   "ok": false,
-   "detalhe": "HTTP 503"
+   "ok": true,
+   "detalhe": "36 pontos"
   },
   "sgs:desemprego": {
-   "ok": false,
-   "detalhe": "HTTP 503"
+   "ok": true,
+   "detalhe": "35 pontos"
   },
   "sgs:ibc_br": {
-   "ok": false,
-   "detalhe": "HTTP 503"
+   "ok": true,
+   "detalhe": "35 pontos"
   },
   "sgs:divida_bruta": {
-   "ok": false,
-   "detalhe": "HTTP 503"
+   "ok": true,
+   "detalhe": "35 pontos"
   },
   "focus": {
    "ok": true,
@@ -75,7 +75,7 @@
   },
   "rss:BBC News Brasil": {
    "ok": true,
-   "detalhe": "30 itens"
+   "detalhe": "32 itens"
   },
   "rss:DW Brasil": {
    "ok": true,
