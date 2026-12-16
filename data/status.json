@@ -1,5 +1,5 @@
 {
- "executado_em": "2026-12-15T07:07:13.224810+00:00",
+ "executado_em": "2026-12-16T04:19:46.313500+00:00",
  "fontes": {
   "sgs:selic_meta": {
    "ok": true,
@@ -66,8 +66,8 @@
    "detalhe": "10 itens"
   },
   "rss:CartaCapital": {
-   "ok": true,
-   "detalhe": "20 itens"
+   "ok": false,
+   "detalhe": "403 Client Error: Forbidden for url: https://www.cartacapital.com.br/feed/"
   },
   "rss:Revista Oeste": {
    "ok": true,
@@ -75,7 +75,7 @@
   },
   "rss:BBC News Brasil": {
    "ok": true,
-   "detalhe": "32 itens"
+   "detalhe": "31 itens"
   },
   "rss:DW Brasil": {
    "ok": true,
