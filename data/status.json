@@ -1,5 +1,5 @@
 {
- "executado_em": "2026-12-16T04:19:46.313500+00:00",
+ "executado_em": "2026-12-16T19:27:49.681391+00:00",
  "fontes": {
   "sgs:selic_meta": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "sgs:dolar_ptax": {
    "ok": true,
-   "detalhe": "273 pontos"
+   "detalhe": "274 pontos"
   },
   "sgs:ipca_mensal": {
    "ok": true,
@@ -66,8 +66,8 @@
    "detalhe": "10 itens"
   },
   "rss:CartaCapital": {
-   "ok": false,
-   "detalhe": "403 Client Error: Forbidden for url: https://www.cartacapital.com.br/feed/"
+   "ok": true,
+   "detalhe": "20 itens"
   },
   "rss:Revista Oeste": {
    "ok": true,
