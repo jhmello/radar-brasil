@@ -1,5 +1,5 @@
 {
- "executado_em": "2026-12-18T15:46:40.150010+00:00",
+ "executado_em": "2026-12-19T14:59:28.070710+00:00",
  "fontes": {
   "sgs:selic_meta": {
    "ok": true,
@@ -38,12 +38,12 @@
    "detalhe": "10 itens"
   },
   "rss:Agência Câmara": {
-   "ok": true,
-   "detalhe": "20 itens"
+   "ok": false,
+   "detalhe": "HTTPSConnectionPool(host='www.camara.leg.br', port=443): Max retries exceeded with url: /noticias/rss/ultimas-noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.camara.leg.br', port=443) at 0x7f0fdb545af0>, 'Connection to www.camara.leg.br timed out. (connect timeout=25)'))"
   },
   "rss:Agência Senado": {
    "ok": false,
-   "detalhe": "404 Client Error: Not Found for url: https://www12.senado.leg.br/noticias/feed/todasasnoticias/feed.xml"
+   "detalhe": "HTTPSConnectionPool(host='www12.senado.leg.br', port=443): Max retries exceeded with url: /noticias/feed/todasasnoticias/feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www12.senado.leg.br', port=443) at 0x7f0fdb546450>, 'Connection to www12.senado.leg.br timed out. (connect timeout=2"
   },
   "rss:G1 Economia": {
    "ok": true,
