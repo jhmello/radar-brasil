@@ -2,102 +2,102 @@
  "IPCA": {
   "2026": {
    "atual": {
-    "data": "2026-12-18",
-    "mediana": 5.2028,
-    "minimo": 4.8372,
+    "data": "2026-12-24",
+    "mediana": 5.2133,
+    "minimo": 4.8744,
     "maximo": 5.49,
-    "respondentes": 149
+    "respondentes": 151
    },
    "quatro_semanas_antes": {
-    "data": "2026-11-19",
-    "mediana": 5.1505,
+    "data": "2026-11-26",
+    "mediana": 5.1716,
     "minimo": 4.7481,
     "maximo": 5.6427,
-    "respondentes": 147
+    "respondentes": 146
    }
   },
   "2027": {
    "atual": {
-    "data": "2026-12-18",
-    "mediana": 5.3765,
+    "data": "2026-12-24",
+    "mediana": 5.3818,
     "minimo": 3.5046,
     "maximo": 6.4797,
-    "respondentes": 149
+    "respondentes": 151
    },
    "quatro_semanas_antes": {
-    "data": "2026-11-19",
-    "mediana": 5.1214,
+    "data": "2026-11-26",
+    "mediana": 5.1877,
     "minimo": 3.5046,
-    "maximo": 6.5002,
-    "respondentes": 146
+    "maximo": 6.65,
+    "respondentes": 145
    }
   }
  },
  "PIB Total": {
   "2026": {
    "atual": {
-    "data": "2026-12-18",
-    "mediana": 1.6949,
+    "data": "2026-12-24",
+    "mediana": 1.6725,
     "minimo": 1.449,
     "maximo": 1.9706,
-    "respondentes": 125
+    "respondentes": 124
    },
    "quatro_semanas_antes": {
-    "data": "2026-11-19",
-    "mediana": 1.7018,
+    "data": "2026-11-26",
+    "mediana": 1.6997,
     "minimo": 1.4273,
     "maximo": 2.2825,
-    "respondentes": 119
+    "respondentes": 114
    }
   },
   "2027": {
    "atual": {
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "mediana": 0.6,
     "minimo": -0.4089,
     "maximo": 2.1514,
-    "respondentes": 124
+    "respondentes": 123
    },
    "quatro_semanas_antes": {
-    "data": "2026-11-19",
-    "mediana": 0.9995,
+    "data": "2026-11-26",
+    "mediana": 0.8988,
     "minimo": -0.3315,
     "maximo": 2.3755,
-    "respondentes": 118
+    "respondentes": 113
    }
   }
  },
  "Câmbio": {
   "2026": {
    "atual": {
-    "data": "2026-12-18",
-    "mediana": 5.68,
+    "data": "2026-12-24",
+    "mediana": 5.675,
     "minimo": 5.2,
-    "maximo": 6.0,
-    "respondentes": 121
+    "maximo": 5.93,
+    "respondentes": 120
    },
    "quatro_semanas_antes": {
-    "data": "2026-11-19",
-    "mediana": 5.55,
-    "minimo": 4.9,
+    "data": "2026-11-26",
+    "mediana": 5.6,
+    "minimo": 5.0755,
     "maximo": 6.0,
-    "respondentes": 121
+    "respondentes": 119
    }
   },
   "2027": {
    "atual": {
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "mediana": 5.55,
     "minimo": 4.8,
     "maximo": 6.42,
-    "respondentes": 122
+    "respondentes": 121
    },
    "quatro_semanas_antes": {
-    "data": "2026-11-19",
+    "data": "2026-11-26",
     "mediana": 5.5,
     "minimo": 4.8,
     "maximo": 6.3,
-    "respondentes": 120
+    "respondentes": 118
    }
   }
  },
@@ -120,18 +120,18 @@
   },
   "2027": {
    "atual": {
-    "data": "2026-12-18",
+    "data": "2026-12-24",
     "mediana": 12.75,
     "minimo": 11.0,
     "maximo": 15.0,
     "respondentes": 149
    },
    "quatro_semanas_antes": {
-    "data": "2026-11-19",
+    "data": "2026-11-26",
     "mediana": 13.0,
     "minimo": 10.5,
     "maximo": 15.0,
-    "respondentes": 144
+    "respondentes": 142
    }
   }
  }
