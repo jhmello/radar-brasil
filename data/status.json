@@ -1,9 +1,9 @@
 {
- "executado_em": "2026-12-29T17:16:17.136436+00:00",
+ "executado_em": "2026-12-30T19:43:06.895670+00:00",
  "fontes": {
   "sgs:selic_meta": {
-   "ok": true,
-   "detalhe": "1101 pontos"
+   "ok": false,
+   "detalhe": "Expecting value: line 1 column 1 (char 0)"
   },
   "sgs:dolar_ptax": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "sgs:desemprego": {
    "ok": true,
-   "detalhe": "35 pontos"
+   "detalhe": "36 pontos"
   },
   "sgs:ibc_br": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "sgs:divida_bruta": {
    "ok": true,
-   "detalhe": "35 pontos"
+   "detalhe": "36 pontos"
   },
   "focus": {
    "ok": true,
