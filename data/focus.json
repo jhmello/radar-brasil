@@ -1,21 +1,5 @@
 {
  "IPCA": {
-  "2026": {
-   "atual": {
-    "data": "2026-12-24",
-    "mediana": 5.2133,
-    "minimo": 4.8744,
-    "maximo": 5.49,
-    "respondentes": 151
-   },
-   "quatro_semanas_antes": {
-    "data": "2026-11-26",
-    "mediana": 5.1716,
-    "minimo": 4.7481,
-    "maximo": 5.6427,
-    "respondentes": 146
-   }
-  },
   "2027": {
    "atual": {
     "data": "2026-12-24",
@@ -31,25 +15,25 @@
     "maximo": 6.65,
     "respondentes": 145
    }
-  }
- },
- "PIB Total": {
-  "2026": {
+  },
+  "2028": {
    "atual": {
     "data": "2026-12-24",
-    "mediana": 1.6725,
-    "minimo": 1.449,
-    "maximo": 1.9706,
-    "respondentes": 124
+    "mediana": 4.0952,
+    "minimo": 3.0,
+    "maximo": 6.0,
+    "respondentes": 136
    },
    "quatro_semanas_antes": {
     "data": "2026-11-26",
-    "mediana": 1.6997,
-    "minimo": 1.4273,
-    "maximo": 2.2825,
-    "respondentes": 114
+    "mediana": 4.0109,
+    "minimo": 3.0,
+    "maximo": 6.0,
+    "respondentes": 134
    }
-  },
+  }
+ },
+ "PIB Total": {
   "2027": {
    "atual": {
     "data": "2026-12-24",
@@ -65,25 +49,25 @@
     "maximo": 2.3755,
     "respondentes": 113
    }
-  }
- },
- "Câmbio": {
-  "2026": {
+  },
+  "2028": {
    "atual": {
     "data": "2026-12-24",
-    "mediana": 5.675,
-    "minimo": 5.2,
-    "maximo": 5.93,
-    "respondentes": 120
+    "mediana": 1.6,
+    "minimo": -0.1,
+    "maximo": 2.803,
+    "respondentes": 93
    },
    "quatro_semanas_antes": {
     "data": "2026-11-26",
-    "mediana": 5.6,
-    "minimo": 5.0755,
-    "maximo": 6.0,
-    "respondentes": 119
+    "mediana": 1.69,
+    "minimo": 0.5,
+    "maximo": 2.803,
+    "respondentes": 88
    }
-  },
+  }
+ },
+ "Câmbio": {
   "2027": {
    "atual": {
     "data": "2026-12-24",
@@ -99,25 +83,25 @@
     "maximo": 6.3,
     "respondentes": 118
    }
+  },
+  "2028": {
+   "atual": {
+    "data": "2026-12-24",
+    "mediana": 5.6,
+    "minimo": 4.7,
+    "maximo": 6.65,
+    "respondentes": 95
+   },
+   "quatro_semanas_antes": {
+    "data": "2026-11-26",
+    "mediana": 5.506,
+    "minimo": 4.7,
+    "maximo": 6.65,
+    "respondentes": 96
+   }
   }
  },
  "Selic": {
-  "2026": {
-   "atual": {
-    "data": "2026-12-09",
-    "mediana": 13.75,
-    "minimo": 13.5,
-    "maximo": 13.75,
-    "respondentes": 143
-   },
-   "quatro_semanas_antes": {
-    "data": "2026-11-11",
-    "mediana": 13.75,
-    "minimo": 13.25,
-    "maximo": 13.75,
-    "respondentes": 144
-   }
-  },
   "2027": {
    "atual": {
     "data": "2026-12-24",
@@ -132,6 +116,22 @@
     "minimo": 10.5,
     "maximo": 15.0,
     "respondentes": 142
+   }
+  },
+  "2028": {
+   "atual": {
+    "data": "2026-12-24",
+    "mediana": 11.0,
+    "minimo": 9.5,
+    "maximo": 13.75,
+    "respondentes": 134
+   },
+   "quatro_semanas_antes": {
+    "data": "2026-11-26",
+    "mediana": 11.25,
+    "minimo": 9.5,
+    "maximo": 15.0,
+    "respondentes": 125
    }
   }
  }
